@@ -1,0 +1,106 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+
+# Virtual Environment
+venv/
+env/
+.venv/
+ENV/
+
+# =========================
+# Build / Distribution
+# =========================
+build/
+dist/
+*.egg-info/
+.eggs/
+
+# =========================
+# Environment Variables
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+
+# =========================
+# Generated OCR Results
+# =========================
+results/
+backend/results/
+*.json
+
+# Keep sample folder if needed
+!results/.gitkeep
+!backend/results/.gitkeep
+
+# =========================
+# Cache
+# =========================
+.pytest_cache/
+.mypy_cache/
+.cache/
+.pyre/
+.ruff_cache/
+
+# =========================
+# Jupyter
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# =========================
+# OS Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Paddle / OCR Temp Files
+# =========================
+*.tmp
+temp/
+tmp/
+
+# =========================
+# SQLite / Local DB
+# =========================
+*.sqlite3
+*.db
+
+# =========================
+# Coverage
+# =========================
+.coverage
+htmlcov/
+
+# =========================
+# PyInstaller
+# =========================
+*.spec
+
+# =========================
+# Misc
+# =========================
+*.bak
+*.old
+
+frontendplan.md
